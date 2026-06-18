@@ -1,0 +1,1252 @@
+{
+  "series": "Harvard Classics",
+  "editor": "Charles W. Eliot",
+  "publisher": "P.F. Collier & Son",
+  "year": 1909,
+  "note": "gutenberg_id values marked needs_verification:true should be confirmed at gutenberg.org before use.",
+  "volumes": [
+    {
+      "volume": 1,
+      "title": "Franklin, Woolman, Penn",
+      "full_title": "The Autobiography of Benjamin Franklin; The Journal of John Woolman; Some Fruits of Solitude by William Penn",
+      "works": [
+        {
+          "title": "The Autobiography of Benjamin Franklin",
+          "author": "Benjamin Franklin",
+          "gutenberg_id": 148
+        },
+        {
+          "title": "The Journal of John Woolman",
+          "author": "John Woolman",
+          "gutenberg_id": 45929,
+          "needs_verification": true
+        },
+        {
+          "title": "Some Fruits of Solitude",
+          "author": "William Penn",
+          "gutenberg_id": 778,
+          "needs_verification": true
+        }
+      ]
+    },
+    {
+      "volume": 2,
+      "title": "Plato, Epictetus, Marcus Aurelius",
+      "full_title": "The Apology, Phaedo, and Crito of Plato; The Golden Sayings of Epictetus; The Meditations of Marcus Aurelius",
+      "works": [
+        {
+          "title": "The Apology of Plato",
+          "author": "Plato",
+          "gutenberg_id": 1656,
+          "needs_verification": true,
+          "note": "Jowett translation"
+        },
+        {
+          "title": "Phaedo",
+          "author": "Plato",
+          "gutenberg_id": 1658,
+          "needs_verification": true,
+          "note": "Jowett translation"
+        },
+        {
+          "title": "Crito",
+          "author": "Plato",
+          "gutenberg_id": 1657,
+          "needs_verification": true,
+          "note": "Jowett translation"
+        },
+        {
+          "title": "The Golden Sayings of Epictetus",
+          "author": "Epictetus",
+          "gutenberg_id": 871
+        },
+        {
+          "title": "The Meditations of Marcus Aurelius",
+          "author": "Marcus Aurelius",
+          "gutenberg_id": 2680
+        }
+      ]
+    },
+    {
+      "volume": 3,
+      "title": "Bacon, Milton, Browne",
+      "full_title": "Essays, Civil and Moral and The New Atlantis by Francis Bacon; Areopagitica and Tractate of Education by John Milton; Religio Medici by Sir Thomas Browne",
+      "works": [
+        {
+          "title": "Essays, Civil and Moral",
+          "author": "Francis Bacon",
+          "gutenberg_id": 575
+        },
+        {
+          "title": "The New Atlantis",
+          "author": "Francis Bacon",
+          "gutenberg_id": 2434
+        },
+        {
+          "title": "Areopagitica",
+          "author": "John Milton",
+          "gutenberg_id": 608
+        },
+        {
+          "title": "Of Education",
+          "author": "John Milton",
+          "gutenberg_id": null,
+          "needs_verification": true,
+          "note": "Search gutenberg.org for 'Milton Education Tractate'"
+        },
+        {
+          "title": "Religio Medici",
+          "author": "Sir Thomas Browne",
+          "gutenberg_id": 9808,
+          "needs_verification": true
+        }
+      ]
+    },
+    {
+      "volume": 4,
+      "title": "Complete Poems in English — Milton",
+      "full_title": "Complete Poems in English by John Milton",
+      "works": [
+        {
+          "title": "Paradise Lost",
+          "author": "John Milton",
+          "gutenberg_id": 26
+        },
+        {
+          "title": "Paradise Regained",
+          "author": "John Milton",
+          "gutenberg_id": 58,
+          "needs_verification": true
+        },
+        {
+          "title": "Samson Agonistes and Shorter Poems",
+          "author": "John Milton",
+          "gutenberg_id": 1745,
+          "needs_verification": true
+        }
+      ]
+    },
+    {
+      "volume": 5,
+      "title": "Emerson — Essays and English Traits",
+      "full_title": "Essays and English Traits by Ralph Waldo Emerson",
+      "works": [
+        {
+          "title": "Essays — First Series",
+          "author": "Ralph Waldo Emerson",
+          "gutenberg_id": 2944
+        },
+        {
+          "title": "Essays — Second Series",
+          "author": "Ralph Waldo Emerson",
+          "gutenberg_id": 2945
+        },
+        {
+          "title": "English Traits",
+          "author": "Ralph Waldo Emerson",
+          "gutenberg_id": 2956
+        }
+      ]
+    },
+    {
+      "volume": 6,
+      "title": "Poems and Songs — Burns",
+      "full_title": "Poems and Songs by Robert Burns",
+      "works": [
+        {
+          "title": "Poems and Songs of Robert Burns",
+          "author": "Robert Burns",
+          "gutenberg_id": 1279
+        }
+      ]
+    },
+    {
+      "volume": 7,
+      "title": "Augustine and Thomas à Kempis",
+      "full_title": "The Confessions of Saint Augustine; The Imitation of Christ by Thomas à Kempis",
+      "works": [
+        {
+          "title": "The Confessions of Saint Augustine",
+          "author": "Saint Augustine",
+          "gutenberg_id": 3296
+        },
+        {
+          "title": "The Imitation of Christ",
+          "author": "Thomas à Kempis",
+          "gutenberg_id": 1653
+        }
+      ]
+    },
+    {
+      "volume": 8,
+      "title": "Nine Greek Dramas",
+      "full_title": "Nine Greek Dramas by Aeschylus, Sophocles, Euripides, and Aristophanes",
+      "works": [
+        {
+          "title": "Prometheus Bound",
+          "author": "Aeschylus",
+          "gutenberg_id": 27
+        },
+        {
+          "title": "Agamemnon",
+          "author": "Aeschylus",
+          "gutenberg_id": 14417,
+          "needs_verification": true
+        },
+        {
+          "title": "Oedipus the King",
+          "author": "Sophocles",
+          "gutenberg_id": 31
+        },
+        {
+          "title": "Antigone",
+          "author": "Sophocles",
+          "gutenberg_id": 31,
+          "note": "Often bundled with Oedipus the King in PG 31; search separately if needed",
+          "needs_verification": true
+        },
+        {
+          "title": "Hippolytus",
+          "author": "Euripides",
+          "gutenberg_id": 4220,
+          "needs_verification": true
+        },
+        {
+          "title": "Medea",
+          "author": "Euripides",
+          "gutenberg_id": 35
+        },
+        {
+          "title": "The Frogs",
+          "author": "Aristophanes",
+          "gutenberg_id": 7998,
+          "needs_verification": true
+        },
+        {
+          "title": "The Clouds",
+          "author": "Aristophanes",
+          "gutenberg_id": 2562,
+          "needs_verification": true
+        },
+        {
+          "title": "The Birds",
+          "author": "Aristophanes",
+          "gutenberg_id": 3013,
+          "needs_verification": true
+        }
+      ]
+    },
+    {
+      "volume": 9,
+      "title": "Cicero and Pliny",
+      "full_title": "On Friendship, On Old Age, and Letters of Cicero; Letters of Pliny the Younger",
+      "works": [
+        {
+          "title": "De Amicitia (On Friendship) and De Senectute (On Old Age)",
+          "author": "Marcus Tullius Cicero",
+          "gutenberg_id": 2808,
+          "needs_verification": true
+        },
+        {
+          "title": "Letters of Cicero",
+          "author": "Marcus Tullius Cicero",
+          "gutenberg_id": 14988,
+          "needs_verification": true
+        },
+        {
+          "title": "Letters of Pliny the Younger",
+          "author": "Pliny the Younger",
+          "gutenberg_id": 2811,
+          "needs_verification": true
+        }
+      ]
+    },
+    {
+      "volume": 10,
+      "title": "Wealth of Nations — Adam Smith",
+      "full_title": "An Inquiry into the Nature and Causes of the Wealth of Nations by Adam Smith",
+      "works": [
+        {
+          "title": "The Wealth of Nations",
+          "author": "Adam Smith",
+          "gutenberg_id": 3300
+        }
+      ]
+    },
+    {
+      "volume": 11,
+      "title": "The Inferno — Dante",
+      "full_title": "The Divine Comedy, Vol. I: The Inferno by Dante Alighieri",
+      "works": [
+        {
+          "title": "The Inferno",
+          "author": "Dante Alighieri",
+          "gutenberg_id": 1001,
+          "needs_verification": true,
+          "note": "HC uses Cary translation; verify which ID corresponds to Cary version"
+        }
+      ]
+    },
+    {
+      "volume": 12,
+      "title": "Plutarch's Lives",
+      "full_title": "Plutarch's Lives (Vol. I), translated from the Greek",
+      "works": [
+        {
+          "title": "Plutarch's Lives, Vol. I",
+          "author": "Plutarch",
+          "gutenberg_id": 674,
+          "needs_verification": true,
+          "note": "Multiple PG volumes exist; this is the Dryden translation Vol I"
+        }
+      ]
+    },
+    {
+      "volume": 13,
+      "title": "The Aeneid — Virgil",
+      "full_title": "The Aeneid of Virgil, translated by John Dryden",
+      "works": [
+        {
+          "title": "The Aeneid",
+          "author": "Virgil",
+          "gutenberg_id": 228,
+          "note": "Dryden translation"
+        }
+      ]
+    },
+    {
+      "volume": 14,
+      "title": "Don Quixote, Part 1 — Cervantes",
+      "full_title": "The History of Don Quixote, Volume 1 by Miguel de Cervantes Saavedra",
+      "works": [
+        {
+          "title": "Don Quixote, Part 1",
+          "author": "Miguel de Cervantes",
+          "gutenberg_id": 996,
+          "note": "Ormsby translation"
+        }
+      ]
+    },
+    {
+      "volume": 15,
+      "title": "Bunyan, Walton, Donne, Herbert",
+      "full_title": "The Pilgrim's Progress by John Bunyan; The Lives of Donne and Herbert by Izaak Walton; Poems by Donne, Herbert, Crashaw, and Vaughan",
+      "works": [
+        {
+          "title": "The Pilgrim's Progress",
+          "author": "John Bunyan",
+          "gutenberg_id": 131
+        },
+        {
+          "title": "The Lives of Donne and Herbert",
+          "author": "Izaak Walton",
+          "gutenberg_id": 35956,
+          "needs_verification": true
+        },
+        {
+          "title": "Poems",
+          "author": "John Donne",
+          "gutenberg_id": 23814,
+          "needs_verification": true
+        },
+        {
+          "title": "The Temple",
+          "author": "George Herbert",
+          "gutenberg_id": 10722,
+          "needs_verification": true
+        }
+      ]
+    },
+    {
+      "volume": 16,
+      "title": "The Thousand and One Nights",
+      "full_title": "Stories from The Thousand and One Nights (The Arabian Nights' Entertainments)",
+      "works": [
+        {
+          "title": "The Thousand and One Nights",
+          "author": "Anonymous",
+          "gutenberg_id": 128,
+          "needs_verification": true,
+          "note": "Many PG editions exist; 128 is one version — verify it matches HC selection"
+        }
+      ]
+    },
+    {
+      "volume": 17,
+      "title": "Folklore and Fable",
+      "full_title": "Folklore and Fable: Aesop, Grimm, Andersen",
+      "works": [
+        {
+          "title": "Aesop's Fables",
+          "author": "Aesop",
+          "gutenberg_id": 11339,
+          "needs_verification": true
+        },
+        {
+          "title": "Grimm's Fairy Tales",
+          "author": "Jacob Grimm and Wilhelm Grimm",
+          "gutenberg_id": 5314
+        },
+        {
+          "title": "Fairy Tales",
+          "author": "Hans Christian Andersen",
+          "gutenberg_id": 1597,
+          "needs_verification": true
+        }
+      ]
+    },
+    {
+      "volume": 18,
+      "title": "Modern English Drama",
+      "full_title": "Modern English Drama: Dryden, Congreve, Goldsmith, and Sheridan",
+      "works": [
+        {
+          "title": "All for Love",
+          "author": "John Dryden",
+          "gutenberg_id": 2062,
+          "needs_verification": true
+        },
+        {
+          "title": "The Way of the World",
+          "author": "William Congreve",
+          "gutenberg_id": 1292,
+          "needs_verification": true
+        },
+        {
+          "title": "She Stoops to Conquer",
+          "author": "Oliver Goldsmith",
+          "gutenberg_id": 383
+        },
+        {
+          "title": "The School for Scandal",
+          "author": "Richard Brinsley Sheridan",
+          "gutenberg_id": 1929,
+          "needs_verification": true
+        }
+      ]
+    },
+    {
+      "volume": 19,
+      "title": "Faust — Goethe; Doctor Faustus — Marlowe",
+      "full_title": "Faust, Part 1 by Johann Wolfgang von Goethe; The Tragical History of Doctor Faustus by Christopher Marlowe",
+      "works": [
+        {
+          "title": "Faust, Part 1",
+          "author": "Johann Wolfgang von Goethe",
+          "gutenberg_id": 14591,
+          "needs_verification": true,
+          "note": "Many translations on PG; verify which translation was used in HC"
+        },
+        {
+          "title": "The Tragical History of Doctor Faustus",
+          "author": "Christopher Marlowe",
+          "gutenberg_id": 779
+        }
+      ]
+    },
+    {
+      "volume": 20,
+      "title": "The Divine Comedy II & III — Dante",
+      "full_title": "The Divine Comedy, Vol. II: Purgatorio and Vol. III: Paradiso by Dante Alighieri",
+      "works": [
+        {
+          "title": "Purgatorio",
+          "author": "Dante Alighieri",
+          "gutenberg_id": 1010,
+          "needs_verification": true,
+          "note": "Cary translation; verify PG ID"
+        },
+        {
+          "title": "Paradiso",
+          "author": "Dante Alighieri",
+          "gutenberg_id": 1009,
+          "needs_verification": true,
+          "note": "Cary translation; verify PG ID"
+        }
+      ]
+    },
+    {
+      "volume": 21,
+      "title": "I Promessi Sposi — Manzoni",
+      "full_title": "I Promessi Sposi (The Betrothed) by Alessandro Manzoni",
+      "works": [
+        {
+          "title": "I Promessi Sposi (The Betrothed)",
+          "author": "Alessandro Manzoni",
+          "gutenberg_id": 21464,
+          "needs_verification": true
+        }
+      ]
+    },
+    {
+      "volume": 22,
+      "title": "The Odyssey — Homer",
+      "full_title": "The Odyssey of Homer, translated by S.H. Butcher and A. Lang",
+      "works": [
+        {
+          "title": "The Odyssey",
+          "author": "Homer",
+          "gutenberg_id": 1727,
+          "note": "Butcher & Lang prose translation"
+        }
+      ]
+    },
+    {
+      "volume": 23,
+      "title": "Two Years Before the Mast — Dana",
+      "full_title": "Two Years Before the Mast: A Personal Narrative by Richard Henry Dana Jr.",
+      "works": [
+        {
+          "title": "Two Years Before the Mast",
+          "author": "Richard Henry Dana Jr.",
+          "gutenberg_id": 4277
+        }
+      ]
+    },
+    {
+      "volume": 24,
+      "title": "On the Origin of Species — Darwin",
+      "full_title": "On the Origin of Species by Means of Natural Selection by Charles Darwin",
+      "works": [
+        {
+          "title": "On the Origin of Species",
+          "author": "Charles Darwin",
+          "gutenberg_id": 1228
+        }
+      ]
+    },
+    {
+      "volume": 25,
+      "title": "Mill and Huxley",
+      "full_title": "Autobiography and Essays by John Stuart Mill; Essays by Thomas Henry Huxley",
+      "works": [
+        {
+          "title": "Autobiography",
+          "author": "John Stuart Mill",
+          "gutenberg_id": 10378,
+          "needs_verification": true
+        },
+        {
+          "title": "On Liberty",
+          "author": "John Stuart Mill",
+          "gutenberg_id": 34901,
+          "needs_verification": true
+        },
+        {
+          "title": "Introductory Science Primer and Essays",
+          "author": "Thomas Henry Huxley",
+          "gutenberg_id": 10430,
+          "needs_verification": true,
+          "note": "Search PG for 'Huxley essays' to find the correct set"
+        }
+      ]
+    },
+    {
+      "volume": 26,
+      "title": "Continental Drama",
+      "full_title": "Continental Drama: Corneille, Racine, Molière, Goethe, Schiller",
+      "works": [
+        {
+          "title": "The Cid",
+          "author": "Pierre Corneille",
+          "gutenberg_id": 32231,
+          "needs_verification": true
+        },
+        {
+          "title": "Phaedra",
+          "author": "Jean Racine",
+          "gutenberg_id": 1977,
+          "needs_verification": true
+        },
+        {
+          "title": "Tartuffe",
+          "author": "Molière",
+          "gutenberg_id": 2027,
+          "needs_verification": true
+        },
+        {
+          "title": "The Physician in Spite of Himself",
+          "author": "Molière",
+          "gutenberg_id": 7700,
+          "needs_verification": true
+        },
+        {
+          "title": "Egmont",
+          "author": "Johann Wolfgang von Goethe",
+          "gutenberg_id": 2054,
+          "needs_verification": true
+        },
+        {
+          "title": "Wilhelm Tell",
+          "author": "Friedrich Schiller",
+          "gutenberg_id": 2782,
+          "needs_verification": true
+        }
+      ]
+    },
+    {
+      "volume": 27,
+      "title": "English Essays: Sidney to Macaulay",
+      "full_title": "English Essays: From Sir Philip Sidney to Macaulay",
+      "works": [
+        {
+          "title": "An Apologie for Poetrie",
+          "author": "Sir Philip Sidney",
+          "gutenberg_id": 1962,
+          "needs_verification": true
+        },
+        {
+          "title": "Of Studies and Selected Essays",
+          "author": "Francis Bacon",
+          "gutenberg_id": 575,
+          "note": "Subset already in Vol 3; verify correct PG ID for this selection"
+        },
+        {
+          "title": "On the Pleasures of Imagination and other essays",
+          "author": "Joseph Addison",
+          "gutenberg_id": 7826,
+          "needs_verification": true
+        },
+        {
+          "title": "Life of Addison and other critical essays",
+          "author": "Thomas Babington Macaulay",
+          "gutenberg_id": 28056,
+          "needs_verification": true
+        }
+      ]
+    },
+    {
+      "volume": 28,
+      "title": "Essays: English and American",
+      "full_title": "Essays: English and American",
+      "works": [
+        {
+          "title": "Selected Essays",
+          "author": "Thomas Carlyle",
+          "gutenberg_id": 20585,
+          "needs_verification": true
+        },
+        {
+          "title": "Selected Essays",
+          "author": "John Henry Newman",
+          "gutenberg_id": null,
+          "note": "Search PG for Newman essays"
+        },
+        {
+          "title": "Selected Essays",
+          "author": "John Ruskin",
+          "gutenberg_id": 30612,
+          "needs_verification": true
+        },
+        {
+          "title": "Selected Essays",
+          "author": "Matthew Arnold",
+          "gutenberg_id": 4210,
+          "needs_verification": true
+        },
+        {
+          "title": "Selected Essays",
+          "author": "Walter Pater",
+          "gutenberg_id": 518,
+          "needs_verification": true
+        },
+        {
+          "title": "Selected Essays",
+          "author": "James Russell Lowell",
+          "gutenberg_id": 4823,
+          "needs_verification": true
+        }
+      ]
+    },
+    {
+      "volume": 29,
+      "title": "The Voyage of the Beagle — Darwin",
+      "full_title": "The Voyage of the Beagle (Journal of Researches) by Charles Darwin",
+      "works": [
+        {
+          "title": "The Voyage of the Beagle",
+          "author": "Charles Darwin",
+          "gutenberg_id": 944
+        }
+      ]
+    },
+    {
+      "volume": 30,
+      "title": "Scientific Papers: Physics, Chemistry, Astronomy, Geology",
+      "full_title": "Scientific Papers in Physics, Chemistry, Astronomy, and Geology",
+      "works": [
+        {
+          "title": "Experimental Researches in Electricity (selections)",
+          "author": "Michael Faraday",
+          "gutenberg_id": 14986,
+          "needs_verification": true
+        },
+        {
+          "title": "On the Conservation of Force",
+          "author": "Hermann von Helmholtz",
+          "gutenberg_id": null,
+          "note": "Search PG for Helmholtz"
+        },
+        {
+          "title": "Popular Lectures and Addresses (selections)",
+          "author": "Lord Kelvin",
+          "gutenberg_id": null,
+          "note": "Search PG for Lord Kelvin / William Thomson"
+        }
+      ]
+    },
+    {
+      "volume": 31,
+      "title": "The Autobiography of Benvenuto Cellini",
+      "full_title": "The Autobiography of Benvenuto Cellini",
+      "works": [
+        {
+          "title": "The Autobiography of Benvenuto Cellini",
+          "author": "Benvenuto Cellini",
+          "gutenberg_id": 4028
+        }
+      ]
+    },
+    {
+      "volume": 32,
+      "title": "Literary and Philosophical Essays",
+      "full_title": "Literary and Philosophical Essays: French, German, and Italian",
+      "works": [
+        {
+          "title": "Essays (selections)",
+          "author": "Michel de Montaigne",
+          "gutenberg_id": 3600,
+          "needs_verification": true,
+          "note": "Many Montaigne translations on PG; verify which matches HC"
+        },
+        {
+          "title": "On the Aesthetic Education of Man",
+          "author": "Friedrich Schiller",
+          "gutenberg_id": null,
+          "note": "Search PG for Schiller aesthetic education"
+        },
+        {
+          "title": "Essays (selections)",
+          "author": "Ernest Renan",
+          "gutenberg_id": null,
+          "note": "Search PG for Renan"
+        }
+      ]
+    },
+    {
+      "volume": 33,
+      "title": "Voyages and Travels: Ancient and Modern",
+      "full_title": "Voyages and Travels: Ancient and Modern",
+      "works": [
+        {
+          "title": "Voyages of Discovery (selections from Purchas His Pilgrimage)",
+          "author": "Samuel Purchas (ed.)",
+          "gutenberg_id": null,
+          "note": "Search PG for Purchas"
+        },
+        {
+          "title": "A New Voyage Round the World (selections)",
+          "author": "William Dampier",
+          "gutenberg_id": 17946,
+          "needs_verification": true
+        },
+        {
+          "title": "A Voyage Round the World (selections)",
+          "author": "George Anson",
+          "gutenberg_id": null,
+          "note": "Search PG for Anson voyage"
+        },
+        {
+          "title": "A Voyage to the Pacific Ocean (selections)",
+          "author": "James Cook",
+          "gutenberg_id": 8106,
+          "needs_verification": true
+        }
+      ]
+    },
+    {
+      "volume": 34,
+      "title": "Descartes, Voltaire, Rousseau, Hobbes",
+      "full_title": "A Discourse on Method by Descartes; Letters on the English, Candide by Voltaire; The Social Contract, Origin of Inequality by Rousseau; Leviathan (selections) by Hobbes",
+      "works": [
+        {
+          "title": "A Discourse on the Method of Rightly Conducting the Reason",
+          "author": "René Descartes",
+          "gutenberg_id": 59
+        },
+        {
+          "title": "Letters on the English",
+          "author": "Voltaire",
+          "gutenberg_id": 2445,
+          "needs_verification": true
+        },
+        {
+          "title": "Candide",
+          "author": "Voltaire",
+          "gutenberg_id": 19942
+        },
+        {
+          "title": "The Social Contract",
+          "author": "Jean-Jacques Rousseau",
+          "gutenberg_id": 46333,
+          "needs_verification": true
+        },
+        {
+          "title": "A Discourse on the Origin of Inequality",
+          "author": "Jean-Jacques Rousseau",
+          "gutenberg_id": 11136,
+          "needs_verification": true
+        },
+        {
+          "title": "Leviathan (selections)",
+          "author": "Thomas Hobbes",
+          "gutenberg_id": 3207
+        }
+      ]
+    },
+    {
+      "volume": 35,
+      "title": "Chronicle and Romance",
+      "full_title": "Chronicle and Romance: Froissart, Malory, Holinshed",
+      "works": [
+        {
+          "title": "Chronicles (selections)",
+          "author": "Jean Froissart",
+          "gutenberg_id": 16457,
+          "needs_verification": true
+        },
+        {
+          "title": "Le Morte d'Arthur (selections)",
+          "author": "Sir Thomas Malory",
+          "gutenberg_id": 1251
+        },
+        {
+          "title": "Chronicles (selections)",
+          "author": "Raphael Holinshed",
+          "gutenberg_id": null,
+          "note": "Search PG for Holinshed Chronicles"
+        }
+      ]
+    },
+    {
+      "volume": 36,
+      "title": "Machiavelli, More, Luther",
+      "full_title": "The Prince by Machiavelli; Utopia by Sir Thomas More; Table-Talk by Martin Luther",
+      "works": [
+        {
+          "title": "The Prince",
+          "author": "Niccolò Machiavelli",
+          "gutenberg_id": 1232
+        },
+        {
+          "title": "Utopia",
+          "author": "Sir Thomas More",
+          "gutenberg_id": 2130
+        },
+        {
+          "title": "Table-Talk of Martin Luther",
+          "author": "Martin Luther",
+          "gutenberg_id": 15399,
+          "needs_verification": true
+        }
+      ]
+    },
+    {
+      "volume": 37,
+      "title": "Locke, Berkeley, Hume",
+      "full_title": "Locke's Essay on Human Understanding (selections); Berkeley's Three Dialogues; Hume's Enquiry Concerning Human Understanding",
+      "works": [
+        {
+          "title": "An Essay Concerning Human Understanding (selections)",
+          "author": "John Locke",
+          "gutenberg_id": 10615,
+          "needs_verification": true
+        },
+        {
+          "title": "Three Dialogues Between Hylas and Philonous",
+          "author": "George Berkeley",
+          "gutenberg_id": 4723
+        },
+        {
+          "title": "An Enquiry Concerning Human Understanding",
+          "author": "David Hume",
+          "gutenberg_id": 9662
+        }
+      ]
+    },
+    {
+      "volume": 38,
+      "title": "Harvey, Jenner, Lister, Pasteur",
+      "full_title": "Scientific Papers: Harvey, Jenner, Lister, Pasteur",
+      "works": [
+        {
+          "title": "On the Motion of the Heart and Blood in Animals",
+          "author": "William Harvey",
+          "gutenberg_id": 16566,
+          "needs_verification": true
+        },
+        {
+          "title": "An Inquiry into the Causes and Effects of the Variolae Vaccinae",
+          "author": "Edward Jenner",
+          "gutenberg_id": 29414,
+          "needs_verification": true
+        },
+        {
+          "title": "On the Antiseptic Principle of the Practice of Surgery",
+          "author": "Joseph Lister",
+          "gutenberg_id": null,
+          "note": "Search PG for Lister antiseptic; may be in a collected scientific papers volume"
+        },
+        {
+          "title": "The Germ Theory and Its Applications to Medicine",
+          "author": "Louis Pasteur",
+          "gutenberg_id": null,
+          "note": "Search PG for Pasteur germ theory; may be in a collected scientific papers volume"
+        }
+      ]
+    },
+    {
+      "volume": 39,
+      "title": "Prefaces and Prologues",
+      "full_title": "Prefaces and Prologues to Famous Books",
+      "works": [
+        {
+          "title": "Prefaces and Prologues (anthology)",
+          "author": "Various",
+          "gutenberg_id": null,
+          "note": "This volume is a custom anthology assembled by Harvard Classics editors. Search PG for individual works (Dryden, Pope, Johnson, Wordsworth prefaces, etc.) or look for a Harvard Classics specific PG entry."
+        }
+      ]
+    },
+    {
+      "volume": 40,
+      "title": "English Poetry I: Chaucer to Gray",
+      "full_title": "English Poetry, Vol. I: Chaucer to Gray",
+      "works": [
+        {
+          "title": "The Canterbury Tales",
+          "author": "Geoffrey Chaucer",
+          "gutenberg_id": 2383
+        },
+        {
+          "title": "Poems",
+          "author": "Edmund Spenser",
+          "gutenberg_id": 1507,
+          "needs_verification": true,
+          "note": "Spenser Faerie Queene and shorter poems"
+        },
+        {
+          "title": "Songs and Sonnets",
+          "author": "John Donne",
+          "gutenberg_id": 23814,
+          "needs_verification": true
+        },
+        {
+          "title": "Poems",
+          "author": "Andrew Marvell",
+          "gutenberg_id": 293,
+          "needs_verification": true
+        },
+        {
+          "title": "Elegy Written in a Country Churchyard and other poems",
+          "author": "Thomas Gray",
+          "gutenberg_id": 9003,
+          "needs_verification": true
+        }
+      ]
+    },
+    {
+      "volume": 41,
+      "title": "English Poetry II: Collins to Fitzgerald",
+      "full_title": "English Poetry, Vol. II: Collins to Fitzgerald",
+      "works": [
+        {
+          "title": "Poems",
+          "author": "William Collins",
+          "gutenberg_id": null,
+          "note": "Search PG for William Collins poems"
+        },
+        {
+          "title": "Poems",
+          "author": "William Blake",
+          "gutenberg_id": 574
+        },
+        {
+          "title": "Poems",
+          "author": "Robert Burns",
+          "gutenberg_id": 1279,
+          "note": "Already included in Vol 6; this vol may contain a selection"
+        },
+        {
+          "title": "Poems",
+          "author": "William Wordsworth",
+          "gutenberg_id": 8044,
+          "needs_verification": true
+        },
+        {
+          "title": "Poems",
+          "author": "Samuel Taylor Coleridge",
+          "gutenberg_id": 9631,
+          "needs_verification": true
+        },
+        {
+          "title": "Poems",
+          "author": "Lord Byron",
+          "gutenberg_id": 4388,
+          "needs_verification": true
+        },
+        {
+          "title": "Poems",
+          "author": "Percy Bysshe Shelley",
+          "gutenberg_id": 4800,
+          "needs_verification": true
+        },
+        {
+          "title": "Poems",
+          "author": "John Keats",
+          "gutenberg_id": 23
+        },
+        {
+          "title": "The Rubaiyat of Omar Khayyam",
+          "author": "Edward FitzGerald",
+          "gutenberg_id": 246,
+          "needs_verification": true
+        }
+      ]
+    },
+    {
+      "volume": 42,
+      "title": "English Poetry III: Tennyson to Whitman",
+      "full_title": "English Poetry, Vol. III: Tennyson to Whitman",
+      "works": [
+        {
+          "title": "Poems",
+          "author": "Alfred, Lord Tennyson",
+          "gutenberg_id": 1099,
+          "needs_verification": true
+        },
+        {
+          "title": "Poems",
+          "author": "Robert Browning",
+          "gutenberg_id": 1456,
+          "needs_verification": true
+        },
+        {
+          "title": "Poems",
+          "author": "Matthew Arnold",
+          "gutenberg_id": 4210,
+          "needs_verification": true
+        },
+        {
+          "title": "Leaves of Grass",
+          "author": "Walt Whitman",
+          "gutenberg_id": 1322
+        }
+      ]
+    },
+    {
+      "volume": 43,
+      "title": "American Historical Documents",
+      "full_title": "American Historical Documents 1000–1904",
+      "works": [
+        {
+          "title": "American Historical Documents",
+          "author": "Various",
+          "gutenberg_id": 7896,
+          "needs_verification": true,
+          "note": "May need to search for individual documents: Mayflower Compact, Declaration of Independence, Constitution, Federalist Papers, Lincoln speeches, etc."
+        }
+      ]
+    },
+    {
+      "volume": 44,
+      "title": "Sacred Writings I",
+      "full_title": "Sacred Writings, Vol. I: Confucian, Hebrew, Christian",
+      "works": [
+        {
+          "title": "The Analects of Confucius",
+          "author": "Confucius",
+          "gutenberg_id": 4094,
+          "needs_verification": true
+        },
+        {
+          "title": "Book of Job (King James Version)",
+          "author": "Anonymous",
+          "gutenberg_id": 8066,
+          "needs_verification": true,
+          "note": "HC may use a selection from the KJV Old Testament"
+        },
+        {
+          "title": "Psalms (King James Version)",
+          "author": "Anonymous",
+          "gutenberg_id": 8066,
+          "needs_verification": true
+        }
+      ]
+    },
+    {
+      "volume": 45,
+      "title": "Sacred Writings II",
+      "full_title": "Sacred Writings, Vol. II: Christian, Buddhist",
+      "works": [
+        {
+          "title": "Acts of the Apostles, Epistles of Paul (King James Version)",
+          "author": "Anonymous",
+          "gutenberg_id": 8066,
+          "needs_verification": true,
+          "note": "Search PG 10 for the King James Bible"
+        },
+        {
+          "title": "The Dhammapada",
+          "author": "Anonymous",
+          "gutenberg_id": 2017,
+          "needs_verification": true
+        }
+      ]
+    },
+    {
+      "volume": 46,
+      "title": "Elizabethan Drama I",
+      "full_title": "Elizabethan Drama, Vol. I: Marlowe and Shakespeare",
+      "works": [
+        {
+          "title": "Tamburlaine the Great, Part I",
+          "author": "Christopher Marlowe",
+          "gutenberg_id": 1094,
+          "needs_verification": true
+        },
+        {
+          "title": "Edward the Second",
+          "author": "Christopher Marlowe",
+          "gutenberg_id": 20288,
+          "needs_verification": true
+        },
+        {
+          "title": "A Midsummer Night's Dream",
+          "author": "William Shakespeare",
+          "gutenberg_id": 1514
+        },
+        {
+          "title": "The Merchant of Venice",
+          "author": "William Shakespeare",
+          "gutenberg_id": 1515
+        },
+        {
+          "title": "As You Like It",
+          "author": "William Shakespeare",
+          "gutenberg_id": 1523
+        },
+        {
+          "title": "Twelfth Night",
+          "author": "William Shakespeare",
+          "gutenberg_id": 1526
+        }
+      ]
+    },
+    {
+      "volume": 47,
+      "title": "Elizabethan Drama II",
+      "full_title": "Elizabethan Drama, Vol. II: Dekker, Jonson, Beaumont, Fletcher, Webster, Massinger",
+      "works": [
+        {
+          "title": "The Shoemaker's Holiday",
+          "author": "Thomas Dekker",
+          "gutenberg_id": 17580,
+          "needs_verification": true
+        },
+        {
+          "title": "Volpone",
+          "author": "Ben Jonson",
+          "gutenberg_id": 4039,
+          "needs_verification": true
+        },
+        {
+          "title": "The Knight of the Burning Pestle",
+          "author": "Francis Beaumont",
+          "gutenberg_id": 4212,
+          "needs_verification": true
+        },
+        {
+          "title": "The Duchess of Malfi",
+          "author": "John Webster",
+          "gutenberg_id": 2232,
+          "needs_verification": true
+        },
+        {
+          "title": "A New Way to Pay Old Debts",
+          "author": "Philip Massinger",
+          "gutenberg_id": 4353,
+          "needs_verification": true
+        }
+      ]
+    },
+    {
+      "volume": 48,
+      "title": "Thoughts and Minor Works",
+      "full_title": "Thoughts and Minor Works by Pascal; Voltaire; Cervantes",
+      "works": [
+        {
+          "title": "Pensées",
+          "author": "Blaise Pascal",
+          "gutenberg_id": 18269
+        },
+        {
+          "title": "Minor Works and Letters",
+          "author": "Voltaire",
+          "gutenberg_id": 2445,
+          "needs_verification": true,
+          "note": "Search PG for specific Voltaire minor works included in HC Vol 48"
+        },
+        {
+          "title": "The Exemplary Novels (selections)",
+          "author": "Miguel de Cervantes",
+          "gutenberg_id": 14420,
+          "needs_verification": true
+        }
+      ]
+    },
+    {
+      "volume": 49,
+      "title": "Epic and Saga",
+      "full_title": "Epic and Saga: Beowulf; The Story of Burnt Njal; The Story of the Volsungs; The Mabinogion",
+      "works": [
+        {
+          "title": "Beowulf",
+          "author": "Anonymous",
+          "gutenberg_id": 16328
+        },
+        {
+          "title": "The Story of Burnt Njal",
+          "author": "Anonymous",
+          "gutenberg_id": 597,
+          "needs_verification": true
+        },
+        {
+          "title": "The Story of the Volsungs",
+          "author": "Anonymous",
+          "gutenberg_id": 1152,
+          "needs_verification": true
+        },
+        {
+          "title": "The Mabinogion",
+          "author": "Anonymous",
+          "gutenberg_id": 5160,
+          "needs_verification": true
+        }
+      ]
+    },
+    {
+      "volume": 50,
+      "title": "Introduction, Reader's Guide, and Indexes",
+      "full_title": "Introduction, Reader's Guide, and Indexes to the Harvard Classics",
+      "works": [
+        {
+          "title": "Reader's Guide to the Harvard Classics",
+          "author": "William A. Neilson",
+          "gutenberg_id": null,
+          "note": "This volume is a reading guide and index compiled specifically for the Harvard Classics series. The full text may not be on Project Gutenberg; search for it directly or source from the Internet Archive."
+        }
+      ]
+    }
+  ]
+}
